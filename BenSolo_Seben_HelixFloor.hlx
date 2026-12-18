@@ -135,6 +135,18 @@
                 "@fs_enabled": false,
                 "@value": 0.0
               }
+            },
+            "block3": {
+              "Drive": {
+                "@fs_enabled": false,
+                "@value": 0.1
+              }
+            },
+            "block1": {
+              "Level": {
+                "@fs_enabled": false,
+                "@value": 0.0
+              }
             }
           }
         },
@@ -190,6 +202,18 @@
                 "@fs_enabled": false,
                 "@value": 0.18
               }
+            },
+            "block3": {
+              "Drive": {
+                "@fs_enabled": false,
+                "@value": 0.28
+              }
+            },
+            "block1": {
+              "Level": {
+                "@fs_enabled": false,
+                "@value": 5.4
+              }
             }
           }
         },
@@ -244,6 +268,18 @@
               "Mix": {
                 "@fs_enabled": false,
                 "@value": 0.12
+              }
+            },
+            "block3": {
+              "Drive": {
+                "@fs_enabled": false,
+                "@value": 0.28
+              }
+            },
+            "block1": {
+              "Level": {
+                "@fs_enabled": false,
+                "@value": 5.4
               }
             }
           }
@@ -622,6 +658,18 @@
                 "@fs_enabled": false,
                 "@value": 0.12
               }
+            },
+            "block3": {
+              "Drive": {
+                "@fs_enabled": false,
+                "@value": 0.28
+              }
+            },
+            "block1": {
+              "Level": {
+                "@fs_enabled": false,
+                "@value": 5.4
+              }
             }
           }
         },
@@ -666,6 +714,22 @@
             "Mix": {
               "@min": 0,
               "@max": 1,
+              "@controller": 19,
+              "@snapshot_disable": false
+            }
+          },
+          "block3": {
+            "Drive": {
+              "@min": 0,
+              "@max": 1,
+              "@controller": 19,
+              "@snapshot_disable": false
+            }
+          },
+          "block1": {
+            "Level": {
+              "@min": -12,
+              "@max": 12,
               "@controller": 19,
               "@snapshot_disable": false
             }
@@ -772,6 +836,18 @@
                 "@fs_enabled": false,
                 "@value": 0.28
               }
+            },
+            "block3": {
+              "Drive": {
+                "@fs_enabled": false,
+                "@value": 0.2
+              }
+            },
+            "block1": {
+              "Level": {
+                "@fs_enabled": false,
+                "@value": 3.0
+              }
             }
           }
         },
@@ -840,6 +916,18 @@
                 "@fs_enabled": false,
                 "@value": 0.12
               }
+            },
+            "block3": {
+              "Drive": {
+                "@fs_enabled": false,
+                "@value": 0.35
+              }
+            },
+            "block1": {
+              "Level": {
+                "@fs_enabled": false,
+                "@value": 5.4
+              }
             }
           }
         },
@@ -895,6 +983,18 @@
                 "@fs_enabled": false,
                 "@value": 0.12
               }
+            },
+            "block3": {
+              "Drive": {
+                "@fs_enabled": false,
+                "@value": 0.28
+              }
+            },
+            "block1": {
+              "Level": {
+                "@fs_enabled": false,
+                "@value": 5.4
+              }
             }
           }
         },
@@ -949,6 +1049,18 @@
               "Mix": {
                 "@fs_enabled": false,
                 "@value": 0.12
+              }
+            },
+            "block3": {
+              "Drive": {
+                "@fs_enabled": false,
+                "@value": 0.28
+              }
+            },
+            "block1": {
+              "Level": {
+                "@fs_enabled": false,
+                "@value": 5.4
               }
             }
           }
