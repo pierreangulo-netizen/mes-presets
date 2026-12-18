@@ -893,7 +893,7 @@
         "@powercab_speaker": 0
       },
       "snapshot3": {
-        "@name": "Twang bright",
+        "@name": "Ballade",
         "@tempo": 120,
         "@valid": true,
         "blocks": {
@@ -901,9 +901,9 @@
           "dsp0": {
             "block0": true,
             "block1": true,
-            "block2": false,
+            "block2": true,
             "block3": true,
-            "block4": false,
+            "block4": true,
             "block5": true,
             "block6": true,
             "cab0": true
@@ -922,41 +922,41 @@
             "block1": {
               "Level": {
                 "@fs_enabled": false,
-                "@value": 2.0
+                "@value": 3.0
               }
             },
             "block2": {
               "Gain": {
                 "@fs_enabled": false,
-                "@value": 0.5
+                "@value": 0.4
               }
             },
             "block3": {
               "Drive": {
                 "@fs_enabled": false,
-                "@value": 0.12
+                "@value": 0.3
               },
               "Treble": {
                 "@fs_enabled": false,
-                "@value": 0.75
+                "@value": 0.55
               }
             },
             "block4": {
               "Mix": {
                 "@fs_enabled": false,
-                "@value": 0.0
+                "@value": 0.25
               }
             },
             "block5": {
               "Feedback": {
                 "@fs_enabled": false,
-                "@value": 0.1
+                "@value": 0.18
               }
             },
             "block6": {
               "Mix": {
                 "@fs_enabled": false,
-                "@value": 0.18
+                "@value": 0.3
               }
             }
           }
@@ -1035,7 +1035,7 @@
         "@custom_name": false
       },
       "snapshot7": {
-        "@name": "Ballade",
+        "@name": "Twang bright",
         "@tempo": 120,
         "@valid": true,
         "blocks": {
@@ -1043,9 +1043,9 @@
           "dsp0": {
             "block0": true,
             "block1": true,
-            "block2": true,
+            "block2": false,
             "block3": true,
-            "block4": true,
+            "block4": false,
             "block5": true,
             "block6": true,
             "cab0": true
@@ -1064,41 +1064,41 @@
             "block1": {
               "Level": {
                 "@fs_enabled": false,
-                "@value": 3.0
+                "@value": 2.0
               }
             },
             "block2": {
               "Gain": {
                 "@fs_enabled": false,
-                "@value": 0.4
+                "@value": 0.5
               }
             },
             "block3": {
               "Drive": {
                 "@fs_enabled": false,
-                "@value": 0.3
+                "@value": 0.12
               },
               "Treble": {
                 "@fs_enabled": false,
-                "@value": 0.55
+                "@value": 0.75
               }
             },
             "block4": {
               "Mix": {
                 "@fs_enabled": false,
-                "@value": 0.25
+                "@value": 0.0
               }
             },
             "block5": {
               "Feedback": {
                 "@fs_enabled": false,
-                "@value": 0.18
+                "@value": 0.1
               }
             },
             "block6": {
               "Mix": {
                 "@fs_enabled": false,
-                "@value": 0.3
+                "@value": 0.18
               }
             }
           }
