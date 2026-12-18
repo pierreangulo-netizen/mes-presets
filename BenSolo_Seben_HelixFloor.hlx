@@ -318,7 +318,7 @@
           "@position": 3,
           "@no_snapshot_bypass": false,
           "Bright": 0,
-          "Drive": 0.28,
+          "Drive": 0.1,
           "ChVol": 0.8,
           "@enabled": true,
           "@path": 0,
@@ -340,7 +340,7 @@
           "@position": 2,
           "Level": 0.75,
           "Tone": 0.65,
-          "@enabled": true
+          "@enabled": false
         },
         "inputB": {
           "@input": 0,
@@ -356,7 +356,7 @@
           "@stereo": false,
           "@type": 0,
           "@position": 1,
-          "Level": 5.4,
+          "Level": 0.0,
           "Mix": 0.65,
           "@enabled": true,
           "Sensitivity": 0.38
@@ -379,11 +379,11 @@
           "@position": 6,
           "@no_snapshot_bypass": false,
           "LowCut": 120,
-          "@enabled": true,
+          "@enabled": false,
           "@path": 0,
           "@trails": true,
           "@type": 7,
-          "Mix": 0.18,
+          "Mix": 0.0,
           "Level": 0,
           "Decay": 0.4,
           "HighCut": 5000,
@@ -433,7 +433,7 @@
           "gain": 10
         },
         "block4": {
-          "@enabled": true,
+          "@enabled": false,
           "ChorusIntensity": 0.4,
           "@type": 0,
           "Stereo": false,
@@ -444,7 +444,7 @@
           "VibratoDepth": 0.5,
           "@path": 0,
           "Level": 1,
-          "Mix": 0.3,
+          "Mix": 0.0,
           "Spread": 0,
           "VibratoRate": 0.7000000476837158,
           "@position": 4,
